@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="./assets/fonts/Inter-Regular.woff2?v=2" as="font" type="font/woff2" crossorigin>
+<title>Card actions — animation</title>
+<style>
+@font-face{font-family:'Inter';src:url('./assets/fonts/Inter-Regular.woff2?v=2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+html,body{margin:0;height:100%;background:#0b0f1a;display:grid;place-items:center;font-family:Inter,-apple-system,Arial,sans-serif}
+.cards{
+  --u:calc(100cqw/470);
+  --ease:cubic-bezier(.22,1,.36,1);
+  container-type:inline-size;
+  width:min(90vw,calc(86vh*470/653),470px);aspect-ratio:470/653;
+  position:relative;overflow:hidden;cursor:pointer;
+  border-radius:calc(var(--u)*30);
+  background:#721c7a;
+}
+.cards .slot{position:absolute;height:calc(var(--u)*73);display:flex;align-items:center;justify-content:center}
+.cards .p{
+  flex:none;height:100%;box-sizing:border-box;overflow:hidden;width:0;opacity:0;
+  border-radius:calc(var(--u)*87.2);
+  display:flex;align-items:center;justify-content:center;gap:calc(var(--u)*14);
+  color:#fff;font-size:calc(var(--u)*40);line-height:1;letter-spacing:-.01em;white-space:nowrap;
+}
+.cards .p>*{flex:none}
+.cards .navy{background:#2c2a88}
+.cards .pink{background:#d67cdf;color:#2c2a88}
+.cards .blue{background:#199cf9}
+.cards svg{width:calc(var(--u)*44);height:calc(var(--u)*44);display:block}
+.cards .caret{width:calc(var(--u)*3.6);height:calc(var(--u)*44);background:#199cf9;margin-left:calc(var(--u)*6)}
+.cards .mag{position:absolute;left:calc(var(--u)*303);top:calc(var(--u)*114);width:calc(var(--u)*111);height:auto;opacity:0;transform-origin:30% 30%}
+
+.cards.go .p{animation:grow .5s var(--ease) forwards;animation-delay:calc(var(--n)*.14s)}
+.cards.go .mag{animation:pop .7s cubic-bezier(.34,1.56,.64,1) forwards;animation-delay:1.35s}
+.cards.go .caret{animation:blink 1s steps(1) 1.6s infinite}
+@keyframes grow{
+  0%{width:0;opacity:0}
+  15%{opacity:1}
+  100%{width:calc(var(--u)*var(--w));opacity:1}
+}
+@keyframes pop{0%{opacity:0;transform:scale(.3) rotate(-18deg)}100%{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){
+  .cards .p{width:calc(var(--u)*var(--w));opacity:1;animation:none!important}
+  .cards .mag{opacity:1;animation:none!important}
+}
+</style>
+</head>
+<body>
+<div class="cards" id="cards" aria-label="Card actions">
+  <div class="slot" style="left:calc(var(--u)*128);top:calc(var(--u)*160);width:calc(var(--u)*227)">
+    <div class="p navy" style="--n:0;--w:227">
+      <svg viewBox="0 0 44 44" fill="none" stroke="#199cf9" stroke-width="4.4" stroke-linecap="round"><circle cx="19" cy="19" r="10.5"/><path d="M27 27l8 8"/></svg>
+      <span>Card</span><i class="caret"></i>
+    </div>
+  </div>
+  <div class="slot" style="left:calc(var(--u)*78);top:calc(var(--u)*237);width:calc(var(--u)*221)">
+    <div class="p pink" style="--n:1;--w:221"><span>Lock card</span></div>
+  </div>
+  <div class="slot" style="left:calc(var(--u)*303);top:calc(var(--u)*237);width:calc(var(--u)*102)">
+    <div class="p blue" style="--n:2;--w:102"><svg viewBox="0 0 44 44" fill="none" stroke="#2c2a88" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22h32M27 11l11 11-11 11"/></svg></div>
+  </div>
+  <div class="slot" style="left:calc(var(--u)*103);top:calc(var(--u)*313);width:calc(var(--u)*276)">
+    <div class="p navy" style="--n:3;--w:276"><span>Activate card</span></div>
+  </div>
+  <div class="slot" style="left:calc(var(--u)*82);top:calc(var(--u)*390);width:calc(var(--u)*102)">
+    <div class="p blue" style="--n:4;--w:102"><svg viewBox="0 0 44 44" fill="none" stroke="#2c2a88" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22h32M27 11l11 11-11 11"/></svg></div>
+  </div>
+  <div class="slot" style="left:calc(var(--u)*187);top:calc(var(--u)*390);width:calc(var(--u)*213)">
+    <div class="p pink" style="--n:5;--w:213"><span>Show pin</span></div>
+  </div>
+  <div class="slot" style="left:calc(var(--u)*108);top:calc(var(--u)*467);width:calc(var(--u)*267)">
+    <div class="p navy" style="--n:6;--w:267"><span>Change limit</span></div>
+  </div>
+  <img class="mag" src="./assets/cards-magnifier.png" alt="">
+</div>
+<script>
+(function(){
+  var el=document.getElementById('cards');
+  function play(){el.classList.remove('go');void el.offsetWidth;el.classList.add('go')}
+  el.addEventListener('click',play);
+  new IntersectionObserver(function(e){if(e[0].isIntersecting)play()},{threshold:.4}).observe(el);
+})();
+</script>
+</body>
+</html>

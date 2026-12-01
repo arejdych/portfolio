@@ -14,7 +14,10 @@
 .nav a:active{color:#1F5BFF;background:transparent;border:1px solid #8FB0FF}
 .nav-spacer{height:86px}
 @media(max-width:820px){.nav-bar{padding:12px 24px 0}.nav{flex-wrap:wrap;row-gap:14px;padding:16px 20px}.nav .links{gap:23px;font-size:17px}.nav-spacer{height:108px}}
+@media(min-width:1600px){.sec,.nav-bar-inner{max-width:1400px!important}}
 </style>
+<script src="./bento.js?v=5"></script>
+<link rel="stylesheet" href="./bento.css?v=88">
 <script src="./vendor/react.js"></script>
 <script src="./vendor/react-dom.js"></script>
 <script src="./support.js"></script>
@@ -280,12 +283,60 @@ html.scrolled .nav-bar,.nav-bar:has(.nav.open){background:rgba(255,255,255,.72);
 <script>(function(){var h=document.documentElement;function s(){h.classList.toggle('scrolled',window.scrollY>8)}s();window.addEventListener('scroll',s,{passive:true})})();document.addEventListener('click',function(e){var n=document.querySelector('.nav');if(!n)return;var t=e.target.closest&&e.target.closest('.nav-toggle'),l=e.target.closest&&e.target.closest('.nav .links a');if(!t&&!l)return;var o=t?!n.classList.contains('open'):false;n.classList.toggle('open',o);var b=n.querySelector('.nav-toggle');if(b)b.setAttribute('aria-expanded',o)});</script>
 <div class="nav-spacer" aria-hidden="true"></div>
 
-<div class="sec hero-sec" style="padding-top:150px;padding-bottom:150px;position:relative">
+<div class="sec hero-sec" style="padding-top:110px;padding-bottom:70px;position:relative">
 <h1 class="h1" style="font-family:'Geist Serif',Geist,serif;font-weight:400;font-size:72px;max-width:1100px">Hi, I’m Aneta!</h1>
-<p style="font-size:21px;line-height:1.5;max-width:760px;margin:36px 0 0">Senior product designer, specializing in fintech and crypto.<br>I approach projects from discovery to delivery, pushing AI to its limits from prototyping in code through shipping the work to production.</p>
+<p style="font-size:clamp(22px,3.2vw + 8px,31.5px);line-height:1.4;max-width:1000px;margin:36px 0 0">Senior product designer, specializing in fintech and crypto.<br>I approach projects from discovery to delivery, pushing AI to its limits from prototyping in code through shipping the work to production.</p>
 </div>
 
-<div class="sec" id="work" style="padding-top:40px;padding-bottom:40px"><div class="h1" style="font-size:46px">Selected work</div></div>
+<div class="sec work-head" id="work" style="padding-top:16px;padding-bottom:20px"><div class="h1" style="font-size:23px;display:none">Selected work</div>
+<label class="layout-switch">Layout
+<select id="work-layout" aria-label="Selected work layout">
+<option value="bento">Bento — 3 boxes</option>
+<option value="bento-lead">Bento — 3 boxes, Lead Designer (current)</option>
+<option value="bento4">Bento — text tile + 4 boxes</option>
+<option value="classic">Classic — full-width covers</option>
+</select></label></div>
+
+<div class="sec" id="work-bento">
+<article class="cs real">
+<div class="bento">
+<div class="r1"><div class="tile"><div><p class="name">Erste Bank</p><p class="company">George Business</p><h3 class="title">One banking platform for companies, across markets</h3><div class="tags"><span class="tag">B2B</span><span class="tag">Web and mobile</span><span class="tag">AI prototyping</span></div><div class="text"><p>George Business is Erste Group's business banking platform for small and medium enterprises. I led the design of one consistent experience across web and mobile, replacing seven separate country platforms and now used by almost 100k companies.</p></div></div><a class="more" href="work-george.html">View case study <span class="arrow" aria-hidden="true">→</span></a></div><div class="cell a"><img src="./assets/george-real-1.png" alt="George Business web overview" loading="lazy"></div></div>
+<div class="r2"><div class="cell b"><div class="lap" role="img" aria-label="George Business account history on laptop"><div class="sc"><img class="lw" src="./assets/ggb-wheel.png" alt="" loading="lazy" style="left:calc(var(--u)*1603);top:calc(var(--u)*-454);width:calc(var(--u)*2475)"><img class="ll" src="./assets/ggb-laptop.png" alt="" loading="lazy"></div></div></div><div class="cell c"><img src="./assets/george-real-3.png" alt="George Business mobile home" loading="lazy"></div><div class="cell d"><img src="./assets/george-real-4.png" alt="George Business cards and accounts on mobile" loading="lazy"></div></div>
+<div class="g5"><div class="g5r g5r1"><div class="cell"><img src="./assets/george-lead-1.png" alt="George Business mobile accounts" loading="lazy"></div><div class="cell"><img src="./assets/george-lead-2.png" alt="George Business web overview" loading="lazy"><div class="ggb" aria-hidden="true"><div class="gr"><div class="gp gt n0" style="--w:536"><span>George</span></div><div class="gp gi r n1" style="--w:426"><img src="./assets/ggb-coin.png" alt=""></div><div class="gp gt n2" style="--w:426"><span>goes</span></div></div><div class="gr"><div class="gp gt n3" style="--w:612"><span>Business</span></div><div class="gp gi l n4" style="--w:427"><img src="./assets/ggb-case.png" alt=""></div></div></div></div></div><div class="g5r g5r2"><div class="cell"><img src="./assets/george-lead-3.png" alt="George Business mobile home" loading="lazy"><div class="cca" aria-hidden="true"><div class="cs" style="left:calc(var(--u)*128);top:calc(var(--u)*160);width:calc(var(--u)*227)"><div class="cp navy m0" style="--w:227"><svg viewBox="0 0 44 44" fill="none" stroke="#199cf9" stroke-width="4.4" stroke-linecap="round"><circle cx="19" cy="19" r="10.5"/><path d="M27 27l8 8"/></svg><span>Card</span><i class="caret"></i></div></div><div class="cs" style="left:calc(var(--u)*78);top:calc(var(--u)*237);width:calc(var(--u)*221)"><div class="cp pink m1" style="--w:221"><span>Lock card</span></div></div><div class="cs" style="left:calc(var(--u)*303);top:calc(var(--u)*237);width:calc(var(--u)*102)"><div class="cp blue m2" style="--w:102"><svg viewBox="0 0 44 44" fill="none" stroke="#2c2a88" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22h32M27 11l11 11-11 11"/></svg></div></div><div class="cs" style="left:calc(var(--u)*103);top:calc(var(--u)*313);width:calc(var(--u)*276)"><div class="cp navy m3" style="--w:276"><span>Activate card</span></div></div><div class="cs" style="left:calc(var(--u)*82);top:calc(var(--u)*390);width:calc(var(--u)*102)"><div class="cp blue m4" style="--w:102"><svg viewBox="0 0 44 44" fill="none" stroke="#2c2a88" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22h32M27 11l11 11-11 11"/></svg></div></div><div class="cs" style="left:calc(var(--u)*187);top:calc(var(--u)*390);width:calc(var(--u)*213)"><div class="cp pink m5" style="--w:213"><span>Show pin</span></div></div><div class="cs" style="left:calc(var(--u)*108);top:calc(var(--u)*467);width:calc(var(--u)*267)"><div class="cp navy m6" style="--w:267"><span>Change limit</span></div></div><img class="cmag" src="./assets/cards-magnifier.png" alt=""></div></div><div class="cell"><div class="lap" role="img" aria-label="George Business account history"><div class="sc"><img class="lw" src="./assets/ggb-wheel.png" alt="" loading="lazy" style="left:calc(var(--u)*1603);top:calc(var(--u)*-454);width:calc(var(--u)*2475)"><img class="ll" src="./assets/ggb-laptop.png" alt="" loading="lazy"></div></div><img class="alt" src="./assets/george-lead-4b.png" alt="" aria-hidden="true" style="--d:14s"></div><div class="cell"><img src="./assets/george-lead-5.png" alt="George Business virtual card" loading="lazy"></div></div></div>
+</div>
+<div class="info">
+<div class="meta m-old"><p class="name">George Business</p><p class="company">Erste Bank</p><dl><dt>Role</dt><dd>Design lead</dd><dt>Year</dt><dd>2024</dd></dl><div class="tags"><span class="tag">B2B</span><span class="tag">Web and mobile</span><span class="tag">AI prototyping</span></div></div>
+<div class="meta m-lead"><p class="name">Erste Bank</p><p class="company">George Business</p><p class="role">Lead Designer</p><div class="tags"><span class="tag">B2B</span><span class="tag">Web and mobile</span><span class="tag">AI prototyping</span></div></div>
+<div class="text"><h3 class="title">One banking platform for companies, across markets</h3><p>George Business is Erste Group's business banking platform for small and medium enterprises. I led the design of one consistent experience across web and mobile, replacing seven separate country platforms and now used by almost 100k companies.</p><a class="more" href="work-george.html">View case study <span class="arrow" aria-hidden="true">→</span></a></div>
+</div>
+</article>
+
+<article class="cs alt fx">
+<div class="bento">
+<div class="tile"><div><p class="name">Erste Bank</p><p class="company">George Business</p><h3 class="title">Big currency trades, done fast, at good rates</h3><div class="tags"><span class="tag">B2B</span><span class="tag">Web and mobile</span></div><div class="text"><p>Companies trade currencies in large amounts, so speed and a good rate matter. I led the design of FX across web and mobile, with live rates and flexible settlement timing that let a company complete a trade in a few taps, every day.</p></div></div><a class="more" href="work-fx.html">View case study <span class="arrow" aria-hidden="true">→</span></a></div>
+<div class="cell a"><img src="./assets/fx-macbook.png" alt="FX products on web" loading="lazy"></div><div class="cell b"><img src="./assets/fx-hand.png" alt="FX trade on mobile" loading="lazy"></div><div class="cell c"><img src="./assets/fx-phones.png" alt="FX products and trades on mobile" loading="lazy"></div><div class="cell d"><img src="./assets/fx-ipad.png?v=4" alt="FX trade on tablet" loading="lazy"></div><div class="cell e"><div class="pr"><div class="pt"><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>EUR CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>USD CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/gb.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>GBP CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/pl.svg)"></b></i>EUR PLN</span><span><i class="fl"><b style="background-image:url(./assets/flags/pl.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>PLN CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/eu.svg)"></b></i>USD EUR</span><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>EUR CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>USD CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/gb.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>GBP CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/pl.svg)"></b></i>EUR PLN</span><span><i class="fl"><b style="background-image:url(./assets/flags/pl.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>PLN CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/eu.svg)"></b></i>USD EUR</span></div></div><div class="pr"><div class="pt"><span><i class="fl"><b style="background-image:url(./assets/flags/pl.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>PLN CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>EUR CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/eu.svg)"></b></i>USD EUR</span><span><i class="fl"><b style="background-image:url(./assets/flags/gb.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>GBP CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/pl.svg)"></b></i>EUR PLN</span><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>USD CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/pl.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>PLN CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>EUR CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/eu.svg)"></b></i>USD EUR</span><span><i class="fl"><b style="background-image:url(./assets/flags/gb.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>GBP CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/pl.svg)"></b></i>EUR PLN</span><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>USD CZK</span></div></div><div class="pr"><div class="pt"><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/eu.svg)"></b></i>USD EUR</span><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/pl.svg)"></b></i>EUR PLN</span><span><i class="fl"><b style="background-image:url(./assets/flags/pl.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>PLN CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>USD CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>EUR CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/gb.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>GBP CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/eu.svg)"></b></i>USD EUR</span><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/pl.svg)"></b></i>EUR PLN</span><span><i class="fl"><b style="background-image:url(./assets/flags/pl.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>PLN CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/us.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>USD CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/eu.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>EUR CZK</span><span><i class="fl"><b style="background-image:url(./assets/flags/gb.svg)"></b><b style="background-image:url(./assets/flags/cz.svg)"></b></i>GBP CZK</span></div></div><img class="gl" src="./assets/fx-globe.png" alt="" loading="lazy"><img class="cn" src="./assets/fx-coin.png" alt="" loading="lazy"></div>
+</div>
+<div class="info">
+<div class="meta m-old"><p class="name">George Business</p><p class="company">Erste Bank</p><dl><dt>Role</dt><dd>Design lead</dd><dt>Year</dt><dd>2024</dd></dl><div class="tags"><span class="tag">B2B</span><span class="tag">Web and mobile</span></div></div>
+<div class="meta m-lead"><p class="name">Erste Bank</p><p class="company">George Business</p><p class="role">Lead Designer</p><div class="tags"><span class="tag">B2B</span><span class="tag">Web and mobile</span></div></div>
+<div class="text"><h3 class="title">Big currency trades, done fast, at good rates</h3><p>Companies trade currencies in large amounts, so speed and a good rate matter. I led the design of FX across web and mobile, with live rates and flexible settlement timing that let a company complete a trade in a few taps, every day.</p><a class="more" href="work-fx.html">View case study <span class="arrow" aria-hidden="true">→</span></a></div>
+</div>
+</article>
+
+<article class="cs">
+<div class="bento">
+<div class="tile"><div><p class="name">Erste Bank</p><p class="company">George Retail</p><h3 class="title">Taking care of money can be fun</h3><div class="tags"><span class="tag">B2C</span><span class="tag">Mobile</span></div><div class="text"><p>FIT is financial health for individuals, designed to make looking after money feel easy and a little fun. AI-supported insights turn spending into clear next steps, from investment comparisons to automatic budgets.</p></div></div><a class="more" href="work-fit.html">View case study <span class="arrow" aria-hidden="true">→</span></a></div>
+<div class="cell a fitbg"><img class="bgimg" src="./assets/fit-bg.jpg" alt="" loading="lazy"><div class="fitph"><img src="./assets/hero-phone-1.png" alt="FIT app: investment insight" loading="lazy"><img class="mid" src="./assets/hero-phone-2.png" alt="FIT app: financial health" loading="lazy"><img src="./assets/hero-phone-3.png" alt="FIT app: budget" loading="lazy"></div></div><div class="cell d"><img src="./assets/cover-fit.png" alt="FIT financial health on mobile" loading="lazy"></div>
+</div>
+<div class="info">
+<div class="meta m-old"><p class="name">George Retail</p><p class="company">Erste Bank</p><dl><dt>Role</dt><dd>Design lead</dd><dt>Year</dt><dd>2024</dd></dl><div class="tags"><span class="tag">B2C</span><span class="tag">Mobile</span></div></div>
+<div class="meta m-lead"><p class="name">Erste Bank</p><p class="company">George Retail</p><p class="role">Lead Designer</p><div class="tags"><span class="tag">B2C</span><span class="tag">Mobile</span></div></div>
+<div class="text"><h3 class="title">Taking care of money can be fun</h3><p>FIT is financial health for individuals, designed to make looking after money feel easy and a little fun. AI-supported insights turn spending into clear next steps, from investment comparisons to automatic budgets.</p><a class="more" href="work-fit.html">View case study <span class="arrow" aria-hidden="true">→</span></a></div>
+</div>
+</article>
+</div>
+
+<div id="work-classic">
 
 <div class="sec project" style="padding-top:80px;padding-bottom:100px">
 <div class="phead"><div class="pl"><div style="font:500 12px Geist,sans-serif;margin-bottom:16px">01 · George Business</div>
@@ -293,7 +344,7 @@ html.scrolled .nav-bar,.nav-bar:has(.nav.open){background:rgba(255,255,255,.72);
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 0"><span class="tag">B2B</span><span class="tag">Web and mobile</span><span class="tag">AI prototyping</span><span class="tag">PRs to production</span></div>
 </div><div class="pr">
 <p style="font-size:16px;line-height:1.5;max-width:760px;margin:28px 0 0">I joined at the very start and led the design of a business banking platform for small and medium enterprises across Europe, now used by almost 100k companies. It brings several legacy systems together into one consistent experience and covers the essentials of everyday company banking: payments, managing accounts and cards, user management, currency exchange and much more.</p>
-<a class="more" href="work-george.html" style="margin:28px 0 48px">Read more <span class="arrow" aria-hidden="true">→</span></a>
+<a class="more" href="work-george.html" style="margin:28px 0 48px">View case study <span class="arrow" aria-hidden="true">→</span></a>
 </div></div>
 <div class="shot"><canvas class="dust" data-kind="section" data-at="74" data-y="48" data-strength="1.05" aria-hidden="true"></canvas><img src="./assets/cover-george.png" alt="George Business web and mobile overview"></div>
 <div class="stats">
@@ -304,12 +355,12 @@ html.scrolled .nav-bar,.nav-bar:has(.nav.open){background:rgba(255,255,255,.72);
 </div>
 
 <div class="sec project" style="padding-top:80px;padding-bottom:100px">
-<div class="phead"><div class="pl"><div style="font:500 12px Geist,sans-serif;margin-bottom:16px">02 · Foreign exchange for companies</div>
+<div class="phead"><div class="pl"><div style="font:500 12px Geist,sans-serif;margin-bottom:16px">02 · George Business</div>
 <h2 class="h1" style="font-size:51px;max-width:1000px">Big currency trades, done fast, at good rates.</h2>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 0"><span class="tag">B2B</span><span class="tag">Web and mobile</span></div>
 </div><div class="pr">
 <p style="font-size:16px;line-height:1.5;max-width:760px;margin:28px 0 0">I led the design of the FX feature in George Business. Companies trade currency in large amounts, so they need to move quickly and secure competitive rates. Live rates and flexible settlement timing let them complete a trade in a few taps, and make currency exchange part of everyday company banking.</p>
-<a class="more" href="work-fx.html" style="margin:28px 0 48px">Read more <span class="arrow" aria-hidden="true">→</span></a>
+<a class="more" href="work-fx.html" style="margin:28px 0 48px">View case study <span class="arrow" aria-hidden="true">→</span></a>
 </div></div>
 <div class="shot"><canvas class="dust" data-kind="section" data-at="26" data-y="48" data-strength="1" aria-hidden="true"></canvas><img src="./assets/cover-fx.png" alt="FX products on web and mobile"></div>
 <div class="mq"><div class="mt">
@@ -320,12 +371,12 @@ html.scrolled .nav-bar,.nav-bar:has(.nav.open){background:rgba(255,255,255,.72);
 
 <div class="sec project" style="padding-top:80px;padding-bottom:100px">
 <div style="display:block">
-<div class="phead"><div class="pl"><div style="font:500 12px Geist,sans-serif;margin-bottom:16px">03 · FIT, financial health</div>
+<div class="phead"><div class="pl"><div style="font:500 12px Geist,sans-serif;margin-bottom:16px">03 · George Retail</div>
 <h2 class="h1" style="font-size:51px">Taking care of money can be fun.</h2>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 0"><span class="tag">B2C</span><span class="tag">Mobile</span></div>
 </div><div class="pr">
 <p style="font-size:16px;line-height:1.5;margin:28px 0 0">FIT is financial health for individuals, designed to make looking after money feel easy and a little fun. AI-supported insights turn spending into clear next steps: investment comparisons, automatic budgets from transaction history, and gentle nudges when people are on track.</p>
-<a class="more" href="work-fit.html">Read more <span class="arrow" aria-hidden="true">→</span></a>
+<a class="more" href="work-fit.html">View case study <span class="arrow" aria-hidden="true">→</span></a>
 </div></div>
 <div class="shot"><canvas class="dust" data-kind="section" data-at="68" data-y="46" data-strength="1" aria-hidden="true"></canvas><img src="./assets/cover-fit.png" alt="FIT financial health insights on mobile"></div>
 </div>
@@ -337,28 +388,29 @@ html.scrolled .nav-bar,.nav-bar:has(.nav.open){background:rgba(255,255,255,.72);
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 0"><span class="tag">B2B</span><span class="tag">Web</span></div>
 </div><div class="pr">
 <p style="font-size:16px;line-height:1.5;margin:28px 0 0">The Financial Health Zone in George Business shows companies how their business is doing and what they can improve. Ratings and key figures give an honest assessment, and an industry comparison shows where the company stands.</p>
-<a class="more" href="work-fhz.html">Read more <span class="arrow" aria-hidden="true">→</span></a>
+<a class="more" href="work-fhz.html">View case study <span class="arrow" aria-hidden="true">→</span></a>
 </div></div>
 <div class="shot"><canvas class="dust" data-kind="section" data-at="68" data-y="46" data-strength="1" aria-hidden="true"></canvas><img src="./assets/financial-health/FH1.png?v=11" alt="Financial Health Zone dashboard in George Business" loading="lazy"><img class="ico-g" src="./assets/icon-graph.png" alt="" loading="lazy"></div>
 </div>
+</div>
 
-<div class="sec" id="experience" style="padding-top:80px;padding-bottom:100px">
+<div class="sec" id="experience" style="padding-top:39px;padding-bottom:70px">
 <div class="h1" style="font-size:46px;margin-bottom:48px">Experience</div>
-<div class="cv"><div style="font-weight:500">Nov 2025 – Present</div><div><b>Senior Product Designer, <a href="https://www.george-labs.com" target="_blank" rel="noopener">George Labs</a> (Erste Group)</b><div style="margin-top:8px;line-height:1.55">Lead design of George Business across web and mobile: Accounts, Cards, FX and Trade Finance. Lead AI adoption in the design team: prototyping in code, shipping PRs, AI-assisted UX audits, automated design system specs and Figma Code Connect.</div></div></div>
-<div class="cv"><div style="font-weight:500">Jun 2023 – Nov 2025</div><div><b>Senior Product Designer, Stealth Company (Freelance)</b><div style="margin-top:8px;line-height:1.55">Led the earn and DeFi offering of a crypto platform with $40B+ in assets: staking across 20+ assets (1M+ users staking), EigenLayer restaking, Auto-Earn with almost 80% activation, and Dual Investment.</div></div></div>
-<div class="cv"><div style="font-weight:500">Oct 2019 – May 2023</div><div><b>Senior Product Designer, <a href="https://www.george-labs.com" target="_blank" rel="noopener">George Labs</a> (Erste Group)</b><div style="margin-top:8px;line-height:1.55">Designed George Business for 60k+ companies, plus digital onboarding with identity verification and automated company register data, and the Financial Health tool that benchmarks SMEs against their industry.</div></div></div>
-<div class="cv"><div style="font-weight:500">Sep 2018 – Nov 2019</div><div><b>Senior Product Designer, <a href="https://www.linkedin.com/company/comgy-io" target="_blank" rel="noopener">Comgy</a></b><div style="margin-top:8px;line-height:1.55">Digital sub-metering platform: meter gateway management web tool, installer app and tenant portal with consumption and CO₂ insights.</div></div></div>
-<div class="cv"><div style="font-weight:500">Jun 2017 – Sep 2018</div><div><b>Senior Product Designer, <a href="https://www.tieto.com" target="_blank" rel="noopener">Tieto</a></b><div style="margin-top:8px;line-height:1.55">Manufacturing execution system for paper mills and a smart-metering installer app for Wiener Netze.</div></div></div>
-<div class="cv"><div style="font-weight:500">Jul 2015 – Jun 2017</div><div><b>Product Designer, <a href="https://www.broadcom.com" target="_blank" rel="noopener">Broadcom</a> (Automic)</b><div style="margin-top:8px;line-height:1.55">Release Manager and Release Orchestration; member of the Automic UX Governance Board.</div></div></div>
-<div class="cv"><div style="font-weight:500">2008 – 2015</div><div><b>UX Designer, Pilot and earlier roles</b><div style="margin-top:8px;line-height:1.55">Startup product design, UX at RST Software House, and early work in architecture and graphic design.</div></div></div>
+<div class="cv"><div style="font-weight:500">Nov 2025 – Present</div><div><b class="co"><a href="https://www.george-labs.com" target="_blank" rel="noopener">George Labs</a> (Erste Group)</b><span class="ro">Senior Product Designer</span><div style="margin-top:8px;line-height:1.55">Lead design of George Business across web and mobile: Accounts, Cards, FX and Trade Finance. Lead AI adoption in the design team: prototyping in code, shipping PRs, AI-assisted UX audits, automated design system specs and Figma Code Connect.</div></div></div>
+<div class="cv"><div style="font-weight:500">Jun 2023 – Nov 2025</div><div><b class="co">Stealth Company (Freelance)</b><span class="ro">Senior Product Designer</span><div style="margin-top:8px;line-height:1.55">Led the earn and DeFi offering of a crypto platform with $40B+ in assets: staking across 20+ assets (1M+ users staking), EigenLayer restaking, Auto-Earn with almost 80% activation, and Dual Investment.</div></div></div>
+<div class="cv"><div style="font-weight:500">Oct 2019 – May 2023</div><div><b class="co"><a href="https://www.george-labs.com" target="_blank" rel="noopener">George Labs</a> (Erste Group)</b><span class="ro">Senior Product Designer</span><div style="margin-top:8px;line-height:1.55">Designed George Business for 60k+ companies, plus digital onboarding with identity verification and automated company register data, and the Financial Health tool that benchmarks SMEs against their industry.</div></div></div>
+<div class="cv"><div style="font-weight:500">Sep 2018 – Nov 2019</div><div><b class="co"><a href="https://www.linkedin.com/company/comgy-io" target="_blank" rel="noopener">Comgy</a></b><span class="ro">Senior Product Designer</span><div style="margin-top:8px;line-height:1.55">Digital sub-metering platform: meter gateway management web tool, installer app and tenant portal with consumption and CO₂ insights.</div></div></div>
+<div class="cv"><div style="font-weight:500">Jun 2017 – Sep 2018</div><div><b class="co"><a href="https://www.tieto.com" target="_blank" rel="noopener">Tieto</a></b><span class="ro">Senior Product Designer</span><div style="margin-top:8px;line-height:1.55">Manufacturing execution system for paper mills and a smart-metering installer app for Wiener Netze.</div></div></div>
+<div class="cv"><div style="font-weight:500">Jul 2015 – Jun 2017</div><div><b class="co"><a href="https://www.broadcom.com" target="_blank" rel="noopener">Broadcom</a> (Automic)</b><span class="ro">Product Designer</span><div style="margin-top:8px;line-height:1.55">Release Manager and Release Orchestration; member of the Automic UX Governance Board.</div></div></div>
+<div class="cv"><div style="font-weight:500">2008 – 2015</div><div><b class="co">Pilot and earlier roles</b><span class="ro">UX Designer</span><div style="margin-top:8px;line-height:1.55">Startup product design, UX at RST Software House, and early work in architecture and graphic design.</div></div></div>
 </div>
-<div class="sec" id="education" style="padding-top:0;padding-bottom:40px">
+<div class="sec" id="education" style="padding-top:0;padding-bottom:28px">
 <div class="h1" style="font-size:32px;margin-bottom:16px">Education</div>
-<div class="cv"><div style="font-weight:500">2019 – 2020</div><div style="line-height:1.55"><b>Postgraduate Degree, User Experience &amp; Product Design</b><div>AGH University of Science and Technology, Kraków</div></div></div>
-<div class="cv"><div style="font-weight:500">2008 – 2014</div><div style="line-height:1.55"><b>M.Arch. / B.Arch., Architecture and Town Planning</b><div>Technical University of Wrocław</div></div></div>
+<div class="cv"><div style="font-weight:500">2019 – 2020</div><div style="line-height:1.55"><b class="co">AGH University of Science and Technology, Kraków</b><span class="ro">Postgraduate Degree, User Experience &amp; Product Design</span></div></div>
+<div class="cv"><div style="font-weight:500">2008 – 2014</div><div style="line-height:1.55"><b class="co">Technical University of Wrocław</b><span class="ro">M.Arch. / B.Arch., Architecture and Town Planning</span></div></div>
 </div>
 
-<div class="sec" id="further" style="padding-top:80px;padding-bottom:40px">
+<div class="sec" id="further" style="padding-top:56px;padding-bottom:28px">
 <div class="h1" style="font-size:46px">More</div>
 <p style="font-size:16px;line-height:1.5;max-width:720px;margin:28px 0 40px;color:#5B6270">Projects, experiments, and articles.</p>
 <div class="cards">
@@ -372,13 +424,13 @@ html.scrolled .nav-bar,.nav-bar:has(.nav.open){background:rgba(255,255,255,.72);
 <div style="font:500 10.4px Geist,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5B6270">Case study</div>
 <div class="h1" style="font-size:21px;margin-top:10px;color:#0B0F1A">AI Experiments</div>
 <p style="font-size:14px;line-height:1.5;margin:13px 0 0;color:#0B0F1A">Hands-on trials with AI in product design: prototyping in code, testing workflows, and pushing tools until they break or ship.</p>
-<div class="go" style="font-size:14px;font-weight:500">Read more →</div>
+<div class="go" style="font-size:14px;font-weight:500">View case study →</div>
 </a>
 <a class="card" href="work-trading.html">
 <div style="font:500 10.4px Geist,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5B6270">Webpage design</div>
 <div class="h1" style="font-size:21px;margin-top:10px;color:#0B0F1A">Trading indicator</div>
 <p style="font-size:14px;line-height:1.5;margin:13px 0 0;color:#0B0F1A">Technical analysis indicator for stocks and indexes.</p>
-<div class="go" style="font-size:14px;font-weight:500">Read more →</div>
+<div class="go" style="font-size:14px;font-weight:500">View case study →</div>
 </a>
 </div>
 </div>
@@ -389,7 +441,7 @@ html.scrolled .nav-bar,.nav-bar:has(.nav.open){background:rgba(255,255,255,.72);
 </div>
 </div>
 </x-dc>
-<script src="./headline.js"></script>
+<script src="./headline.js?v=3"></script>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5600}}'>
 class Component extends DCLogic {
 renderVals() { return {}; }

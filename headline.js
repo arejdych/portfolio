@@ -47,8 +47,10 @@
   }
 
   function scan() {
-    var list = document.querySelectorAll("h1.h1:not([data-hl]), h2.h1:not([data-hl])");
+    var list = document.querySelectorAll("h1.h1:not([data-hl]), h2.h1:not([data-hl]), #work-bento h3.title:not([data-hl]), #contact > .h1:not([data-hl])");
     for (var i = 0; i < list.length; i++) split(list[i]);
+    var seen = document.querySelectorAll('[data-hl]:not(.hl-in)');
+    for (var j = 0; j < seen.length; j++) io.observe(seen[j]);
   }
 
   var t;

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="./assets/fonts/Inter-Regular.woff2?v=2" as="font" type="font/woff2" crossorigin>
+<title>George goes Business — animation</title>
+<style>
+@font-face{font-family:'Inter';src:url('./assets/fonts/Inter-Regular.woff2?v=2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+html,body{margin:0;height:100%;background:#0b0f1a;display:grid;place-items:center;font-family:Inter,-apple-system,"Helvetica Neue",Arial,sans-serif}
+.ggb{
+  --u:calc(100cqw/2000);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --dur:.5s;
+  container-type:inline-size;
+  width:min(92vw,1100px);aspect-ratio:2000/1108;
+  position:relative;overflow:hidden;cursor:pointer;
+  border-radius:calc(var(--u)*100);
+  background:linear-gradient(180deg,#022D66 0%,#0054C1 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+}
+.ggb .row{display:flex;justify-content:center;height:calc(var(--u)*264)}
+.ggb .row+.row{margin-top:calc(var(--u)*3)}
+.ggb .p{
+  flex:none;height:100%;box-sizing:border-box;overflow:hidden;
+  border-radius:calc(var(--u)*140);
+  width:0;opacity:0;
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-weight:400;font-size:calc(var(--u)*98);letter-spacing:-.01em;white-space:nowrap;
+}
+.ggb .t{border:calc(var(--u)*4) solid #fff}
+.ggb .t span{flex:none}
+.ggb .i{background:#001E47}
+.ggb .i img{height:100%;width:auto;flex:none;display:block}
+.ggb .i.l{justify-content:flex-start}
+.ggb .i.r{justify-content:flex-end}
+
+.ggb.go .p{animation:grow var(--dur) var(--ease) forwards;animation-delay:calc(var(--n)*.2s)}
+@keyframes grow{
+  0%{width:0;opacity:0}
+  15%{opacity:1}
+  100%{width:calc(var(--u)*var(--w));opacity:1}
+}
+.ggb.out .p{animation:none;width:calc(var(--u)*var(--w));opacity:0;transition:opacity .4s}
+@media (prefers-reduced-motion:reduce){
+  .ggb .p{width:calc(var(--u)*var(--w));opacity:1;animation:none!important}
+}
+</style>
+</head>
+<body>
+<div class="ggb" id="ggb" aria-label="George goes Business">
+  <div class="row">
+    <div class="p t" style="--n:0;--w:536"><span>George</span></div>
+    <div class="p i r" style="--n:1;--w:426"><img src="./assets/ggb-coin.png" alt=""></div>
+    <div class="p t" style="--n:2;--w:426"><span>goes</span></div>
+  </div>
+  <div class="row">
+    <div class="p t" style="--n:3;--w:612"><span>Business</span></div>
+    <div class="p i l" style="--n:4;--w:427"><img src="./assets/ggb-case.png" alt=""></div>
+  </div>
+</div>
+<script>
+(function(){
+  var el=document.getElementById('ggb'),timer;
+  function play(){
+    clearTimeout(timer);
+    el.classList.remove('go','out');
+    void el.offsetWidth;
+    el.classList.add('go');
+  }
+  el.addEventListener('click',play);
+  new IntersectionObserver(function(e){ if(e[0].isIntersecting) play(); },{threshold:.4}).observe(el);
+})();
+</script>
+</body>
+</html>
