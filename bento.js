@@ -2,8 +2,11 @@
   var KEY = 'work-layout';
   var VALID = ['bento', 'bento-lead', 'bento4', 'classic'];
   var root = document.documentElement;
+  var LOCAL = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname);
+  if (LOCAL) root.classList.add('dev-layout');
 
   function read() {
+    if (!LOCAL) return 'bento-lead';
     var q = new URLSearchParams(location.search).get('layout');
     if (VALID.indexOf(q) > -1) return q;
     try { var s = localStorage.getItem(KEY); if (VALID.indexOf(s) > -1) return s; } catch (e) {}

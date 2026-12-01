@@ -307,3 +307,7 @@ html.layout-bento-lead #work-bento .cs.fx:hover .cell.e img.cn{transform:none}
 #work-bento .cs.fx .cell.e .fl b{position:absolute;inset:0;background-size:cover;background-position:center}
 #work-bento .cs.fx .cell.e .fl b:first-child{clip-path:inset(0 50% 0 0)}
 #work-bento .cs.fx .cell.e .fl b:last-child{clip-path:inset(0 0 0 50%)}
+
+/* layout selector is a local-only dev tool */
+.layout-switch{display:none!important}
+html.dev-layout .layout-switch{display:flex!important}
