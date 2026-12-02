@@ -383,7 +383,7 @@ html.dev-layout .layout-switch{display:flex!important}
 @media(min-width:821px){.hp-stats .st-track{gap:14px}.hp-stats .st-track>div{padding:24px 30px;min-width:152px}}
 @media(min-width:821px){.hp-stats{gap:50px}}
 .hero-lead .ai-pill{display:inline-flex;align-items:center;gap:8px;margin-top:24px;padding:9px 18px 9px 14px;border-radius:999px;font:500 clamp(14px,.5vw + 12px,17px)/1.2 Geist,sans-serif;letter-spacing:0;color:#fff;background:linear-gradient(100deg,#3b6cf0,#7b4bdc);box-shadow:0 6px 20px rgba(91,80,220,.3),inset 0 1px 0 rgba(255,255,255,.35)}
-@media(min-width:821px){.hp-stats .st-track>div{padding:17.5px 30px}}
+@media(min-width:821px){.hp-stats .st-track>div{padding:22.5px 30px}}
 .ai-pill .rot{display:inline-grid;overflow:hidden;transition:width .5s cubic-bezier(.65,0,.35,1)}
 .ai-pill .rot>span{grid-area:1/1;justify-self:start;white-space:nowrap;visibility:hidden}
 .ai-pill .rot>span.on{visibility:visible}
