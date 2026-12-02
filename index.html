@@ -456,7 +456,7 @@ html.scrolled .nav-bar,.nav-bar:has(.nav.open){background:rgba(255,255,255,.72);
 </div>
 </div>
 </x-dc>
-<script>(function(){var M=32;function c(e){return e.target.closest&&e.target.closest('.hp-stats .st-track>div')}
+<script>(function(){var M=24;function c(e){return e.target.closest&&e.target.closest('.hp-stats .st-track>div,#further .card')}
 document.addEventListener('pointermove',function(e){var d=c(e);if(!d||e.pointerType==='touch')return;var r=d.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;d.style.setProperty('--ry',(x*M).toFixed(2)+'deg');d.style.setProperty('--rx',(-y*M).toFixed(2)+'deg')});
 document.addEventListener('pointerout',function(e){var d=c(e);if(d&&!d.contains(e.relatedTarget)){d.style.setProperty('--rx','0deg');d.style.setProperty('--ry','0deg')}});})();</script>
 <script src="./headline.js?v=7"></script>
