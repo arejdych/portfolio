@@ -23,8 +23,9 @@ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isInte
 (function f(t){var p=Math.min(1,(t-t0)/d),v=1-Math.pow(1-p,3);e.textContent=Math.round(to*v)+s;if(p<1)requestAnimationFrame(f);})(t0);});},{threshold:.6});
 els.forEach(function(e){io.observe(e);});}
 poll=setInterval(run,100);setTimeout(function(){clearInterval(poll)},8000);})();</script>
+<script src="./animated-gradient.js?v=2"></script>
 <script src="./bento.js?v=6"></script>
-<link rel="stylesheet" href="./bento.css?v=119">
+<link rel="stylesheet" href="./bento.css?v=122">
 <script src="./vendor/react.js"></script>
 <script src="./vendor/react-dom.js"></script>
 <script src="./support.js"></script>
@@ -36,7 +37,7 @@ poll=setInterval(run,100);setTimeout(function(){clearInterval(poll)},8000);})();
 <style>
 @font-face{font-family:'Geist Serif';src:url('./assets/fonts/GeistSerif-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 html{scroll-padding-top:100px}
-body{margin:0}
+html,body{background:#fff}body{margin:0;overflow-x:hidden}
 a{color:#0B0F1A}a:hover{color:#1F5BFF}
 .cv a{color:#1F5BFF;text-decoration:none}.cv a:hover{color:#1442C8}
 .px{position:absolute;left:0;right:0;top:0;height:1040px;overflow:hidden;pointer-events:none;-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
@@ -276,8 +277,8 @@ html.scrolled .nav-bar,.nav-bar:has(.nav.open){background:rgba(255,255,255,.72);
 })();
 </script>
 </helmet>
-<div style="background:#fff;color:#0B0F1A;font-family:Geist,sans-serif;position:relative;overflow:hidden">
-<div class="top-grad" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i></div>
+<div style="background:transparent;color:#0B0F1A;font-family:Geist,sans-serif;position:relative">
+<div class="top-grad" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i><canvas class="ag"></canvas></div>
 <div class="px" style="display:none"><canvas class="dust" data-kind="hero" data-at="78" data-strength="1" data-fade-top="0" aria-hidden="true"></canvas></div>
 <div class="px-foot"><canvas class="dust" data-kind="foot" data-at="78" data-y="72" data-strength="0.95" data-fade-top="0" aria-hidden="true"></canvas></div>
 
