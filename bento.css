@@ -317,7 +317,7 @@ html.dev-layout .layout-switch{display:flex!important}
 .hp-stats div{display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center}
 .hp-stats b{font:400 48px/1 'Geist Serif',Geist,serif;letter-spacing:-.02em;color:#0B0F1A}
 .hp-stats span{font-size:15px;color:rgba(11,15,26,.6)}
-.hp-logos{display:flex;align-items:center;gap:24px 64px;flex-wrap:wrap;justify-content:center;padding-top:0}
+.hp-logos{display:flex;align-items:center;gap:24px 96px;flex-wrap:wrap;justify-content:center;padding-top:0}
 .hp-logos span{font:600 20px Geist,sans-serif;letter-spacing:-.02em;color:rgba(11,15,26,.55)}
 .hp-logos .hp-l{font:500 14px Geist,sans-serif;letter-spacing:0;color:rgba(11,15,26,.45)}
 @media(max-width:820px){.hp-stats{gap:28px}.hp-stats b{font-size:36px}.hp-logos{gap:12px 24px}.hp-logos span{font-size:17px}}
@@ -329,7 +329,7 @@ html.dev-layout .layout-switch{display:flex!important}
 .hp-logos img[src*=george]{height:22px}
 .hp-logos img[src*=broadcom]{height:27px}
 .hp-logos img[src*=tieto]{height:22px}
-@media(max-width:820px){.hp-logos{gap:20px 36px}}
+@media(max-width:820px){.hp-logos{gap:20px 54px}}
 .hp-logos a.hl{position:relative;display:inline-flex;align-items:center}
 .hp-logos a.hl img.c{position:absolute;left:0;top:0;opacity:0;filter:none;transition:opacity .2s}
 .hp-logos a.hl img.g{transition:opacity .2s}
