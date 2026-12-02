@@ -324,3 +324,8 @@ html.dev-layout .layout-switch{display:flex!important}
 .hp-logos img{width:auto;height:30px;filter:brightness(0);opacity:.55}
 .hp-logos img[src*=broadcom]{filter:none;opacity:.55}
 .hp-logos img.mul{mix-blend-mode:multiply}
+.hp-logos{align-items:center}
+.hp-logos img[src*=erste]{height:36px}
+.hp-logos img[src*=george]{height:28px}
+.hp-logos img[src*=broadcom]{height:34px}
+.hp-logos img[src*=tieto]{height:27px}
