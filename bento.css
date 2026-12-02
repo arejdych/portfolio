@@ -348,5 +348,5 @@ html.dev-layout .layout-switch{display:flex!important}
 @keyframes tg2{to{transform:translate(-20vw,150px) scale(1.2)}}
 @keyframes tg3{to{transform:translate(-14vw,-90px) scale(.9)}}
 @media(prefers-reduced-motion:reduce){.top-grad i{animation:none}}
-.top-grad canvas.ag{opacity:.7;position:absolute;inset:0;width:100%;height:100%;display:block}
+.top-grad canvas.ag{position:absolute;inset:0;width:100%;height:100%;display:block}
 .top-grad~.sec,.top-grad~#work-bento,.top-grad~#work-classic{position:relative;z-index:1}
