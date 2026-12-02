@@ -82,7 +82,7 @@ void main() {
       var r = canvas.getBoundingClientRect(), side = Math.max(1, Math.min(r.width, r.height));
       px = (e.clientX - (r.left + r.width / 2)) / side;
       py = (r.top + r.height / 2 - e.clientY) / side;
-      goal = e.clientY < r.bottom ? 1 : 0;
+      goal = e.clientY >= r.top && e.clientY <= r.bottom ? 1 : 0;
     });
     var time = 80, last = 0;
     function frame(now) {
