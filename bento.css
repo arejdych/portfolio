@@ -321,6 +321,6 @@ html.dev-layout .layout-switch{display:flex!important}
 .hp-logos span{font:600 20px Geist,sans-serif;letter-spacing:-.02em;color:rgba(11,15,26,.55)}
 .hp-logos .hp-l{font:500 14px Geist,sans-serif;letter-spacing:0;color:rgba(11,15,26,.45)}
 @media(max-width:820px){.hp-stats{gap:28px}.hp-stats b{font-size:36px}.hp-logos{gap:12px 24px}.hp-logos span{font-size:17px}}
-.hp-logos img{width:auto;filter:grayscale(1) contrast(.9);opacity:.6}
-.hp-logos img.inv{filter:brightness(0);opacity:.6}
+.hp-logos img{width:auto;height:30px;filter:brightness(0);opacity:.55}
+.hp-logos img[src*=broadcom]{filter:none;opacity:.55}
 .hp-logos img.mul{mix-blend-mode:multiply}
