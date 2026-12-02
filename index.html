@@ -23,7 +23,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isInte
 (function f(t){var p=Math.min(1,(t-t0)/d),v=1-Math.pow(1-p,3);e.textContent=Math.round(to*v)+s;if(p<1)requestAnimationFrame(f);})(t0);});},{threshold:.6});
 els.forEach(function(e){io.observe(e);});}
 poll=setInterval(run,100);setTimeout(function(){clearInterval(poll)},8000);})();</script>
-<script src="./animated-gradient.js?v=6"></script>
+<script src="./animated-gradient.js?v=7"></script>
 <script src="./bento.js?v=6"></script>
 <link rel="stylesheet" href="./bento.css?v=135">
 <script src="./vendor/react.js"></script>
