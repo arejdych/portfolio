@@ -8,7 +8,7 @@
 .nav-bar{position:fixed;top:0;left:0;right:0;z-index:50;padding:16px 64px 0;pointer-events:none;box-sizing:border-box}
 .nav-bar-inner{max-width:1312px;margin:0 auto;pointer-events:none}
 .nav{display:flex;justify-content:space-between;align-items:center;gap:29px;padding:17px 26px;border-radius:999px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.75);box-shadow:0 10px 40px rgba(11,15,26,.08);backdrop-filter:blur(18px) saturate(1.35);-webkit-backdrop-filter:blur(18px) saturate(1.35);pointer-events:auto}
-.nav .brand{font:600 24px Inter,sans-serif;letter-spacing:-.02em}
+.nav .brand{font:600 24px Geist,sans-serif;letter-spacing:-.02em}
 .nav .links{display:flex;gap:43px;font-size:18px;font-weight:500;flex-wrap:wrap}
 .nav a{text-decoration:none;color:#0B0F1A;padding:8px 14px;border-radius:999px;border:1px solid transparent;transition:background-color .16s ease,color .16s ease,border-color .16s ease}
 .nav a:hover,.nav a:focus-visible{color:#1F5BFF;background:transparent;border:1px solid #B7CBFF}
@@ -29,13 +29,13 @@ poll=setInterval(run,100);setTimeout(function(){clearInterval(poll)},8000);})();
 <script src="./vendor/react.js"></script>
 <script src="./vendor/react-dom.js"></script>
 <script src="./support.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&display=swap">
 <style>@media(prefers-reduced-motion:no-preference){h1.h1:not([data-hl]){opacity:0}}</style>
 </head>
 <body>
 <x-dc>
 <helmet>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,400;0,500;0,600;0,700;1,600&amp;display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:'Geist Serif';src:url('./assets/fonts/GeistSerif-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 html{scroll-padding-top:100px}
@@ -52,17 +52,17 @@ canvas.dust{display:block;width:100%;height:100%;image-rendering:auto;pointer-ev
 .shot>img.ico-g{position:absolute;z-index:2;right:2%;bottom:-8%;width:21.6%;height:auto;pointer-events:none;filter:drop-shadow(0 18px 24px rgba(11,15,26,.18))}
 @media(max-width:820px){.shot>img.ico-g{width:28.8%}}
 .phead{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;margin-bottom:48px}.phead .pr{padding-top:28px}.phead .pr>p{margin-top:0!important}.phead h2{max-width:none!important}.phead .more{margin:28px 0 0!important}@media(max-width:820px){.phead{grid-template-columns:1fr;gap:24px}.phead .pr{padding-top:0}}
-.h1{font-family:Inter,sans-serif;font-weight:600;letter-spacing:-.04em;line-height:.98;margin:0;color:#0B0F1A}
-.chip{display:inline-block;padding:6px 11px;border:1px solid #0B0F1A;border-radius:999px;font:500 11px Inter,sans-serif;color:#0B0F1A;background:#fff}
+.h1{font-family:Geist,sans-serif;font-weight:600;letter-spacing:-.04em;line-height:.98;margin:0;color:#0B0F1A}
+.chip{display:inline-block;padding:6px 11px;border:1px solid #0B0F1A;border-radius:999px;font:500 11px Geist,sans-serif;color:#0B0F1A;background:#fff}
 .mq{overflow:hidden;margin-top:40px;width:100vw;margin-left:calc(50% - 50vw);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .mt{display:flex;width:max-content;animation:mq 45s linear infinite}
 .mg{display:flex;gap:12px;padding-right:12px}
 .q{color:#5B6270;margin-left:-6px}
-.pair{display:inline-flex;align-items:center;gap:10px;padding:18px 28px;border:1px solid #D9DCE3;border-radius:999px;font:500 18px Inter,sans-serif;white-space:nowrap;background:#fff}
+.pair{display:inline-flex;align-items:center;gap:10px;padding:18px 28px;border:1px solid #D9DCE3;border-radius:999px;font:500 18px Geist,sans-serif;white-space:nowrap;background:#fff}
 @keyframes mq{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media(prefers-reduced-motion:reduce){.mt{animation:none}}
-.tag{display:inline-block;padding:6px 11px;border-radius:999px;background:#EEF0F4;color:#4A5160;font:500 11px Inter,sans-serif}
-.more{display:inline-flex;align-items:center;gap:8px;margin-top:28px;padding:11px 21px;border-radius:999px;background:#0B0F1A;color:#fff;font:500 14px Inter,sans-serif;text-decoration:none;transition:transform .16s ease,background-color .16s ease}
+.tag{display:inline-block;padding:6px 11px;border-radius:999px;background:#EEF0F4;color:#4A5160;font:500 11px Geist,sans-serif}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:28px;padding:11px 21px;border-radius:999px;background:#0B0F1A;color:#fff;font:500 14px Geist,sans-serif;text-decoration:none;transition:transform .16s ease,background-color .16s ease}
 .more:hover,.more:focus-visible{color:#fff;background:#1a2030}
 .more:active{transform:scale(.97)}
 .more .arrow{display:inline-block;transition:transform .16s ease}
@@ -78,7 +78,7 @@ canvas.dust{display:block;width:100%;height:100%;image-rendering:auto;pointer-ev
 .nav-bar{position:fixed;top:0;left:0;right:0;z-index:50;padding:16px 64px 0;pointer-events:none;box-sizing:border-box}
 .nav-bar-inner{max-width:1312px;margin:0 auto;pointer-events:none}
 .nav{display:flex;justify-content:space-between;align-items:center;gap:29px;padding:17px 26px;border-radius:999px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.75);box-shadow:0 10px 40px rgba(11,15,26,.08);backdrop-filter:blur(18px) saturate(1.35);-webkit-backdrop-filter:blur(18px) saturate(1.35);pointer-events:auto}
-.nav .brand{font:600 24px Inter,sans-serif;letter-spacing:-.02em}
+.nav .brand{font:600 24px Geist,sans-serif;letter-spacing:-.02em}
 .nav .links{display:flex;gap:43px;font-size:18px;font-weight:500;flex-wrap:wrap}
 .nav a{text-decoration:none;color:#0B0F1A;padding:8px 14px;border-radius:999px;border:1px solid transparent;transition:background-color .16s ease,color .16s ease,border-color .16s ease}
 .nav a:hover,.nav a:focus-visible{color:#1F5BFF;background:transparent;border:1px solid #B7CBFF}
@@ -101,7 +101,7 @@ html.scrolled .nav-fade{opacity:1}
 .nav-bar:has(.nav.open){background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(18px) saturate(1.35);backdrop-filter:blur(18px) saturate(1.35)}
 .nav-bar-inner{max-width:1312px;margin:0 auto;padding:0 64px;box-sizing:content-box;pointer-events:auto}
 .nav{min-height:72px;padding:0;gap:24px;border:0;border-radius:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
-.nav .brand{font:600 18px Inter,sans-serif;letter-spacing:-.01em}
+.nav .brand{font:600 18px Geist,sans-serif;letter-spacing:-.01em}
 .nav .links{gap:4px!important;font-size:14px!important;font-weight:500!important;align-items:center;flex-wrap:nowrap}
 .nav .links a{padding:7px 12px;border:1px solid transparent;color:#5B6270;transition:color .15s ease,background-color .15s ease,border-color .15s ease}
 .nav .links a:hover,.nav .links a:focus-visible{color:#0B0F1A;background:transparent;border-color:rgba(11,15,26,.25)}
@@ -290,7 +290,7 @@ html.scrolled .nav-fade{opacity:1}
 })();
 </script>
 </helmet>
-<div style="background:transparent;color:#0B0F1A;font-family:Inter,sans-serif;position:relative">
+<div style="background:transparent;color:#0B0F1A;font-family:Geist,sans-serif;position:relative">
 <div class="top-grad" aria-hidden="true"><canvas class="ag"></canvas></div>
 <div class="px" style="display:none"><canvas class="dust" data-kind="hero" data-at="78" data-strength="1" data-fade-top="0" aria-hidden="true"></canvas></div>
 <div class="px-foot"><canvas class="ag" aria-hidden="true"></canvas></div>
@@ -366,7 +366,7 @@ html.scrolled .nav-fade{opacity:1}
 <div id="work-classic">
 
 <div class="sec project" style="padding-top:80px;padding-bottom:100px">
-<div class="phead"><div class="pl"><div style="font:500 12px Inter,sans-serif;margin-bottom:16px">01 · George Business</div>
+<div class="phead"><div class="pl"><div style="font:500 12px Geist,sans-serif;margin-bottom:16px">01 · George Business</div>
 <h2 class="h1" style="font-size:51px;max-width:1000px">One banking platform for companies, across markets.</h2>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 0"><span class="tag">B2B</span><span class="tag">Web and mobile</span><span class="tag">AI prototyping</span><span class="tag">PRs to production</span></div>
 </div><div class="pr">
@@ -382,7 +382,7 @@ html.scrolled .nav-fade{opacity:1}
 </div>
 
 <div class="sec project" style="padding-top:80px;padding-bottom:100px">
-<div class="phead"><div class="pl"><div style="font:500 12px Inter,sans-serif;margin-bottom:16px">02 · George Business</div>
+<div class="phead"><div class="pl"><div style="font:500 12px Geist,sans-serif;margin-bottom:16px">02 · George Business</div>
 <h2 class="h1" style="font-size:51px;max-width:1000px">Big currency trades, done fast, at good rates.</h2>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 0"><span class="tag">B2B</span><span class="tag">Web and mobile</span></div>
 </div><div class="pr">
@@ -398,7 +398,7 @@ html.scrolled .nav-fade{opacity:1}
 
 <div class="sec project" style="padding-top:80px;padding-bottom:100px">
 <div style="display:block">
-<div class="phead"><div class="pl"><div style="font:500 12px Inter,sans-serif;margin-bottom:16px">03 · George Retail</div>
+<div class="phead"><div class="pl"><div style="font:500 12px Geist,sans-serif;margin-bottom:16px">03 · George Retail</div>
 <h2 class="h1" style="font-size:51px">Taking care of money can be fun.</h2>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 0"><span class="tag">B2C</span><span class="tag">Mobile</span></div>
 </div><div class="pr">
@@ -410,7 +410,7 @@ html.scrolled .nav-fade{opacity:1}
 </div>
 
 <div class="sec project" style="padding-top:80px;padding-bottom:100px">
-<div class="phead"><div class="pl"><div style="font:500 12px Inter,sans-serif;margin-bottom:16px">04 · Financial Health Zone for companies</div>
+<div class="phead"><div class="pl"><div style="font:500 12px Geist,sans-serif;margin-bottom:16px">04 · Financial Health Zone for companies</div>
 <h2 class="h1" style="font-size:51px">Financial health for companies.</h2>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 0"><span class="tag">B2B</span><span class="tag">Web</span></div>
 </div><div class="pr">
@@ -442,19 +442,19 @@ html.scrolled .nav-fade{opacity:1}
 <p style="font-size:16px;line-height:1.5;max-width:720px;margin:28px 0 40px;color:#5B6270">Projects, experiments, and articles.</p>
 <div class="cards">
 <a class="card" href="article.html">
-<div style="font:500 10.4px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5B6270">Article</div>
+<div style="font:500 10.4px Geist,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5B6270">Article</div>
 <div class="h1" style="font-size:21px;margin-top:10px;color:#0B0F1A">How to evaluate a stock</div>
 <p style="font-size:14px;line-height:1.5;margin:13px 0 0;color:#0B0F1A">A short explanation of a scoring model for comparing stocks.</p>
 <div class="go" style="font-size:14px;font-weight:500">Read more →</div>
 </a>
 <a class="card" href="work-ai.html">
-<div style="font:500 10.4px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5B6270">Case study</div>
+<div style="font:500 10.4px Geist,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5B6270">Case study</div>
 <div class="h1" style="font-size:21px;margin-top:10px;color:#0B0F1A">AI Experiments</div>
 <p style="font-size:14px;line-height:1.5;margin:13px 0 0;color:#0B0F1A">Hands-on trials with AI in product design: prototyping in code, testing workflows, and pushing tools until they break or ship.</p>
 <div class="go" style="font-size:14px;font-weight:500">View case study →</div>
 </a>
 <a class="card" href="work-trading.html">
-<div style="font:500 10.4px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5B6270">Webpage design</div>
+<div style="font:500 10.4px Geist,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5B6270">Webpage design</div>
 <div class="h1" style="font-size:21px;margin-top:10px;color:#0B0F1A">Trading indicator</div>
 <p style="font-size:14px;line-height:1.5;margin:13px 0 0;color:#0B0F1A">Technical analysis indicator for stocks and indexes.</p>
 <div class="go" style="font-size:14px;font-weight:500">View case study →</div>
@@ -463,8 +463,8 @@ html.scrolled .nav-fade{opacity:1}
 </div>
 
 <div class="sec" id="contact" style="padding-top:60px;padding-bottom:140px">
-<div class="h1" style="font-family:Inter,sans-serif;font-weight:400;font-size:72px">Let’s talk.</div>
-<a href="mailto:arejdych@gmail.com" style="display:inline-block;margin-top:32px;font:600 36px Inter,sans-serif;letter-spacing:-.02em;text-decoration:underline;text-underline-offset:8px">arejdych@gmail.com</a>
+<div class="h1" style="font-family:'Geist Serif',Geist,serif;font-weight:400;font-size:72px">Let’s talk.</div>
+<a href="mailto:arejdych@gmail.com" style="display:inline-block;margin-top:32px;font:600 36px Geist,sans-serif;letter-spacing:-.02em;text-decoration:underline;text-underline-offset:8px">arejdych@gmail.com</a>
 </div>
 </div>
 </x-dc>
