@@ -315,12 +315,12 @@ html.dev-layout .layout-switch{display:flex!important}
 .hero-proof{margin-top:56px;display:flex;flex-direction:column;gap:80px}
 .hp-stats{display:flex;gap:48px;flex-wrap:wrap;justify-content:center}
 .hp-stats div{display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center}
-.hp-stats b{font:700 24px/1.1 Geist,sans-serif;letter-spacing:-.03em;color:#0B0F1A}
+.hp-stats b{font:700 36px/1.1 Geist,sans-serif;letter-spacing:-.03em;color:#0B0F1A}
 .hp-stats span{font-size:15px;color:rgba(11,15,26,.6)}
 .hp-logos{display:flex;align-items:center;gap:24px 144px;flex-wrap:wrap;justify-content:center;padding-top:0}
 .hp-logos span{font:600 20px Geist,sans-serif;letter-spacing:-.02em;color:rgba(11,15,26,.55)}
 .hp-logos .hp-l{font:500 14px Geist,sans-serif;letter-spacing:0;color:rgba(11,15,26,.45)}
-@media(max-width:820px){.hp-stats{gap:28px}.hp-stats b{font-size:22px}.hp-logos{gap:12px 24px}.hp-logos span{font-size:17px}}
+@media(max-width:820px){.hp-stats{gap:28px}.hp-stats b{font-size:30px}.hp-logos{gap:12px 24px}.hp-logos span{font-size:17px}}
 .hp-logos img{width:auto;height:30px;filter:brightness(0);opacity:.55}
 .hp-logos img[src*=broadcom]{filter:none;opacity:.55}
 .hp-logos img.mul{mix-blend-mode:multiply}
