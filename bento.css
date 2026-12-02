@@ -374,7 +374,7 @@ html.dev-layout .layout-switch{display:flex!important}
 .hp-stats .st-track>div{background:linear-gradient(135deg,rgba(255,255,255,.55),rgba(255,255,255,.2));backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(255,255,255,.7);box-shadow:0 8px 32px rgba(60,70,160,.12),inset 0 1px 0 rgba(255,255,255,.9);transform:perspective(600px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));transition:transform .15s ease-out,box-shadow .25s;will-change:transform}
 .hp-stats .st-track>div:hover{box-shadow:0 16px 40px rgba(60,70,160,.2),inset 0 1px 0 rgba(255,255,255,.95)}
 @media(prefers-reduced-motion:reduce){.hp-stats .st-track>div{transform:none}}
-.hp-stats .st-track>div:hover{--sc:1.26;z-index:2}
+.hp-stats .st-track>div:hover{z-index:2}
 #further .card{background:linear-gradient(135deg,rgba(255,255,255,.55),rgba(255,255,255,.2));backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(255,255,255,.7);border-radius:20px;box-shadow:0 8px 32px rgba(60,70,160,.12),inset 0 1px 0 rgba(255,255,255,.9);transform:perspective(600px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));transition:transform .15s ease-out,box-shadow .25s;will-change:transform}
 #further .card:hover{--sc:1.03;box-shadow:0 16px 40px rgba(60,70,160,.2),inset 0 1px 0 rgba(255,255,255,.95)}
 #further>.h1,#further>p{text-align:center;margin-left:auto!important;margin-right:auto!important}
@@ -387,3 +387,9 @@ html.dev-layout .layout-switch{display:flex!important}
 .ai-pill .rot{display:inline-grid;overflow:hidden;transition:width .5s cubic-bezier(.65,0,.35,1)}
 .ai-pill .rot>span{grid-area:1/1;justify-self:start;white-space:nowrap;visibility:hidden}
 .ai-pill .rot>span.on{visibility:visible}
+@media(min-width:821px){
+.hp-stats .st-track>div{font-size:16px;width:13.4em;height:6.8em;min-width:0;padding:0;box-sizing:border-box;justify-content:center;margin:0;transition:font-size .25s ease,margin .25s ease,transform .15s ease-out,box-shadow .25s ease}
+.hp-stats .st-track>div b{font-size:2.25em}
+.hp-stats .st-track>div span{font-size:.9375em}
+.hp-stats .st-track>div:hover{font-size:20.16px;margin:-.7em -1.38em}
+}
