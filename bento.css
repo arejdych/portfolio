@@ -337,3 +337,4 @@ html.dev-layout .layout-switch{display:flex!important}
 .hp-logos a.hl:hover img.g,.hp-logos a.hl:focus-visible img.g{opacity:0}
 .hp-logos a.hl:hover img{opacity:1}
 .hp-logos a.hl:hover img.g,.hp-logos a.hl:focus-visible img.g{opacity:0}
+.hp-logos a.hl,.hp-logos a.hl img{cursor:pointer}
