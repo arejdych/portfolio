@@ -9,13 +9,13 @@ html.layout-classic #work-bento{display:none}
 .layout-switch select:focus-visible{outline:2px solid #1F5BFF;outline-offset:2px}
 
 #work-bento{padding-top:20px;padding-bottom:40px}
-#work-bento .cs{margin-bottom:96px}
+#work-bento .cs{margin-bottom:125px}
 #work-bento .cell{border-radius:28px;overflow:hidden;background:#EEF0F4}
 #work-bento .cell img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:transform .4s ease}
 #work-bento .cs:hover .cell img{transform:scale(1.02)}
 #work-bento .tags{display:flex;gap:8px;flex-wrap:wrap}
 #work-bento .more{margin:0}
-#work-bento .title{font-family:Geist,sans-serif;font-weight:700;font-size:clamp(1.56rem,1.2rem + 1.44vw,1.92rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 16px}
+#work-bento .title{font-family:Geist,sans-serif;font-weight:700;font-size:clamp(1.87rem,1.44rem + 1.73vw,2.3rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 16px}
 #work-bento .text p{font-size:16px;line-height:1.575;color:#4A5160;margin:0;max-width:620px}
 #work-bento .text .more{margin-top:16px}
 
@@ -56,7 +56,7 @@ html.layout-bento4 #work-bento .alt .d{grid-column:8/13}
   .layout-switch{width:100%}
   .layout-switch select{flex:1;min-width:0}
   #work-bento{padding-top:24px}
-  #work-bento .cs{margin-bottom:64px}
+  #work-bento .cs{margin-bottom:83px}
   #work-bento .more{display:flex;justify-content:center;align-self:stretch;box-sizing:border-box;width:100%}
   #work-bento .bento{grid-template-columns:1fr;height:auto}
   #work-bento .bento .cell{height:300px}
