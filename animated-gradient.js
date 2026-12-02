@@ -109,9 +109,9 @@ void main() {
       c.dataset.ag = "1";
       var ok = init(c, {
         base: c.dataset.base || "#ffffff",
-        accent: c.dataset.accent || "#aebcfa",
-        ink: c.dataset.ink || "#8f86e8",
-        intensity: 0.85, scale: 1, speed: 1
+        accent: c.dataset.accent || "#8d9ef5",
+        ink: c.dataset.ink || "#7a6fe0",
+        intensity: 1, scale: 1, speed: 1
       });
       if (!ok) c.style.display = "none";
     }
