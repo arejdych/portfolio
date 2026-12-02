@@ -339,4 +339,12 @@ html.dev-layout .layout-switch{display:flex!important}
 .hp-logos a.hl:hover img.g,.hp-logos a.hl:focus-visible img.g{opacity:0}
 .hp-logos a.hl,.hp-logos a.hl img{cursor:pointer}
 .hero-sub{display:inline-block;margin-top:20px;font-size:clamp(17px,1vw + 12px,22px);line-height:1.45;color:rgba(11,15,26,.6)}
-.top-grad{position:absolute;top:0;left:0;right:0;height:1000px;z-index:0;pointer-events:none;background:radial-gradient(70% 90% at 88% 20%,rgba(92,128,220,.55),transparent 70%),radial-gradient(125% 125% at 50% 90%,#fff 40%,rgba(108,78,196,.6) 100%);-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.top-grad{position:absolute;top:0;left:0;right:0;height:1000px;z-index:0;pointer-events:none;overflow:hidden;background:#fff;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+.top-grad i{position:absolute;border-radius:50%;filter:blur(70px);will-change:transform}
+.top-grad .a{width:60vw;height:520px;left:-10vw;top:-120px;background:rgba(176,190,255,.55);animation:tg1 18s ease-in-out infinite alternate}
+.top-grad .b{width:55vw;height:480px;right:-8vw;top:-80px;background:rgba(196,170,248,.5);animation:tg2 22s ease-in-out infinite alternate}
+.top-grad .c{width:50vw;height:400px;left:25vw;top:140px;background:rgba(170,214,250,.45);animation:tg3 26s ease-in-out infinite alternate}
+@keyframes tg1{to{transform:translate(18vw,120px) scale(1.15)}}
+@keyframes tg2{to{transform:translate(-20vw,150px) scale(1.2)}}
+@keyframes tg3{to{transform:translate(-14vw,-90px) scale(.9)}}
+@media(prefers-reduced-motion:reduce){.top-grad i{animation:none}}
