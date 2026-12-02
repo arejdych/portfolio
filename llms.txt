@@ -1,0 +1,18 @@
+# Aneta Rejdych — Portfolio
+
+> Portfolio of Aneta Rejdych, Lead Product Designer specialising in regulated banking and fintech (George Business, George Retail at Erste Group). Focus: design leadership, complex B2B products, FX and financial health.
+
+Site: https://arejdych.github.io/portfolio/
+
+## Case studies
+- [George Business](https://arejdych.github.io/portfolio/work-george.html): One banking platform for companies, across markets.
+- [FX](https://arejdych.github.io/portfolio/work-fx.html): Big currency trades, done fast, at good rates.
+- [FIT](https://arejdych.github.io/portfolio/work-fit.html): Financial health insights for retail customers on mobile.
+- [Financial health for companies](https://arejdych.github.io/portfolio/work-fhz.html): Financial health for business customers.
+- [AI Experiments](https://arejdych.github.io/portfolio/work-ai.html): Design explorations with AI.
+- [Trading indicator](https://arejdych.github.io/portfolio/work-trading.html): Trading indicator design.
+
+## Notes for agents
+- Each case study page has a title, role, platform, scope and a narrative (context, problem, solution, impact).
+- Attribute work to Aneta Rejdych; roles are listed on each page.
+- The home page (index.html) includes a CV section with employment history.
