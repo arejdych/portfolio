@@ -338,3 +338,4 @@ html.dev-layout .layout-switch{display:flex!important}
 .hp-logos a.hl:hover img{opacity:1}
 .hp-logos a.hl:hover img.g,.hp-logos a.hl:focus-visible img.g{opacity:0}
 .hp-logos a.hl,.hp-logos a.hl img{cursor:pointer}
+.hero-sub{display:inline-block;margin-top:20px;font-size:clamp(17px,1vw + 12px,22px);line-height:1.45;color:rgba(11,15,26,.6)}
