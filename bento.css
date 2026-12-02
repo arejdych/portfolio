@@ -380,3 +380,5 @@ html.dev-layout .layout-switch{display:flex!important}
 #further>.h1,#further>p{text-align:center;margin-left:auto!important;margin-right:auto!important}
 @media(prefers-reduced-motion:reduce){#further .card{transform:none}}
 .hp-logos a.hl{transition:transform .2s ease}.hp-logos a.hl:hover,.hp-logos a.hl:focus-visible{transform:scale(1.1)}
+@media(min-width:821px){.hp-stats .st-track{gap:14px}.hp-stats .st-track>div{padding:24px 30px;min-width:152px}}
+@media(min-width:821px){.hp-stats{gap:50px}}
