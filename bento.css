@@ -371,14 +371,3 @@ html.dev-layout .layout-switch{display:flex!important}
 .hp-stats .st-track>div{background:#fff;border:1px solid rgba(11,15,26,.08);border-radius:20px;padding:24px 36px;min-width:190px}
 .hp-stats .st-track{gap:20px}
 @media(max-width:820px){.hp-stats .st-track{gap:14px}.hp-stats .st-track>div{padding:18px 26px;min-width:170px}@keyframes stmq{to{transform:translateX(calc(-50% - 7px))}}}
-@property --fill{syntax:"<number>";inherits:true;initial-value:0}
-@media(prefers-reduced-motion:no-preference){
-.hp-stats{perspective:1100px}
-.hp-stats .st-track>div:not(.dup){--s:-1;background:radial-gradient(circle at 100% 0,#0a45ff calc(var(--fill)*150% - 40%),rgba(10,69,255,0) calc(var(--fill)*150%)),#fff;color:#0B0F1A;opacity:0;animation:dealfly 1.5s cubic-bezier(.2,.7,.2,1) both,dealfill 2.6s ease both;animation-delay:var(--d,.5s)}
-.hp-stats .st-track>div:not(.dup):nth-child(2){--d:.85s}
-.hp-stats .st-track>div:not(.dup):nth-child(3){--s:1;--d:1.2s}
-.hp-stats .st-track>div:not(.dup) b{color:color-mix(in srgb,#fff calc(clamp(0,(var(--fill) - .35)*4,1)*100%),#0B0F1A)}
-.hp-stats .st-track>div:not(.dup) span{color:color-mix(in srgb,rgba(255,255,255,.8) calc(clamp(0,(var(--fill) - .35)*4,1)*100%),rgba(11,15,26,.6))}
-@keyframes dealfly{from{opacity:1;transform:translate3d(calc(var(--s)*140px),150px,0) rotateX(28deg) rotateY(calc(var(--s)*-62deg)) rotateZ(calc(var(--s)*-58deg))}60%{opacity:1}to{opacity:1;transform:none}}
-@keyframes dealfill{0%{--fill:0}35%{--fill:1}65%{--fill:1}100%{--fill:0}}
-}
