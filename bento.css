@@ -379,3 +379,4 @@ html.dev-layout .layout-switch{display:flex!important}
 #further .card:hover{--sc:1.03;box-shadow:0 16px 40px rgba(60,70,160,.2),inset 0 1px 0 rgba(255,255,255,.95)}
 #further>.h1,#further>p{text-align:center;margin-left:auto!important;margin-right:auto!important}
 @media(prefers-reduced-motion:reduce){#further .card{transform:none}}
+.hp-logos a.hl{transition:transform .2s ease}.hp-logos a.hl:hover,.hp-logos a.hl:focus-visible{transform:scale(1.1)}
