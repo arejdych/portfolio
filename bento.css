@@ -364,3 +364,6 @@ html.dev-layout .layout-switch{display:flex!important}
 @media(prefers-reduced-motion:reduce){.st-track{animation:none}}
 .top-grad::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 52% 300px at 50% 425px,rgba(255,255,255,.96) 0,rgba(255,255,255,.88) 40%,rgba(255,255,255,0) 100%)}
 @media(max-width:820px){.top-grad::after{background:radial-gradient(ellipse 95% 280px at 50% 350px,rgba(255,255,255,.96) 0,rgba(255,255,255,.88) 40%,rgba(255,255,255,0) 100%)}}
+.hero-lead{font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:clamp(26px,3.4vw + 4px,44px);line-height:1.1;letter-spacing:-.022em;color:#0B0F1A}
+.hero-lead .hero-sub{font-family:Geist,sans-serif;font-weight:400;letter-spacing:0}
+.hero-lead{text-wrap:balance}
