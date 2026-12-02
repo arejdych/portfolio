@@ -7,7 +7,9 @@
     ".hl-c{display:inline-block;opacity:0;filter:blur(10px);transform:translateY(.12em);" +
     "transition:opacity .55s ease,filter .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);" +
     "transition-delay:calc(var(--i)*26ms)}" +
-    ".hl-in .hl-c{opacity:1;filter:blur(0);transform:none}";
+    ".hl-in .hl-c{opacity:1;filter:blur(0);transform:none}" +
+    "h1.h1 .hl-c{filter:blur(16px);transform:translateY(.2em);transition-duration:1s,1.1s,1.1s;transition-delay:calc(.35s + var(--i)*70ms)}" +
+    "h1.h1.hl-in .hl-c{filter:blur(0);transform:none}";
   document.head.appendChild(css);
 
   var io = new IntersectionObserver(function (entries) {
