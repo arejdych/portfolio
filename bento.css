@@ -352,3 +352,13 @@ html.dev-layout .layout-switch{display:flex!important}
 @keyframes hpmq{to{transform:translateX(calc(-50% - 28px))}}
 }
 @media(prefers-reduced-motion:reduce){.hp-track{animation:none}}
+.hp-stats .st-track{display:contents}
+.hp-stats .dup{display:none}
+@media(max-width:820px){
+.hp-stats{display:block;overflow:hidden;mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.hp-stats .st-track{display:flex;flex-direction:row;align-items:flex-start;text-align:left;gap:56px;width:max-content;animation:stmq 20s linear infinite}
+.hp-stats .dup{display:flex}
+.hp-stats .st-track>div{flex:none}
+@keyframes stmq{to{transform:translateX(calc(-50% - 28px))}}
+}
+@media(prefers-reduced-motion:reduce){.st-track{animation:none}}
