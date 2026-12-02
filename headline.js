@@ -16,9 +16,15 @@
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
       io.unobserve(e.target);
-      requestAnimationFrame(function () {
-        e.target.classList.add("hl-in");
-      });
+      var t = e.target;
+      void t.offsetWidth;
+      var go = function () {
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { t.classList.add("hl-in"); });
+        });
+      };
+      if (document.readyState === "complete") setTimeout(go, 150);
+      else window.addEventListener("load", function () { setTimeout(go, 150); }, { once: true });
     });
   }, { threshold: 0.2 });
 
