@@ -393,3 +393,17 @@ html.dev-layout .layout-switch{display:flex!important}
 .hp-stats .st-track>div span{font-size:.9375em}
 .hp-stats .st-track>div:hover{font-size:20.16px;margin:-.7em -1.38em}
 }
+@media(max-width:820px){
+.hero-sec p.hero-lead{font-size:28px!important;line-height:1.15}
+.hero-lead .ai-pill{font-size:15px}
+.hp-stats{mask:none;-webkit-mask:none;overflow:visible}
+.hp-stats .st-track{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:auto;animation:none;transform:none}
+.hp-stats .dup{display:none}
+.hp-stats .st-track>div{font-size:11px;width:auto;height:auto;min-height:6.4em;padding:12px 4px;margin:0;min-width:0;text-align:center;align-items:center}
+.hp-stats .st-track>div b{font-size:2.2em}
+.hp-stats .st-track>div span{font-size:1em;line-height:1.2}
+.hp-stats .st-track>div:hover{font-size:11px;margin:0}
+html.layout-bento-lead #work-bento .fitbg .fitph{gap:3cqw}
+html.layout-bento-lead #work-bento .fitbg .fitph img{height:66cqh;margin-bottom:-3cqh}
+html.layout-bento-lead #work-bento .fitbg .fitph img.mid{height:78cqh;margin-bottom:-3cqh}
+}
