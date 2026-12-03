@@ -14,7 +14,9 @@ posthog.init('phc_rXocHwV3Fnn8ikS7xdJqceB8DdhWhdorYXB6jXZ2tmd9', {
   var KEY = 'consent-replay';
   function enable() {
     posthog.set_config({ persistence: 'localStorage+cookie', disable_session_recording: false });
-    posthog.startSessionRecording();
+    posthog.opt_in_capturing && posthog.opt_in_capturing();
+    posthog.startSessionRecording(true);
+    posthog.capture('replay_consent_granted');
   }
   var saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
