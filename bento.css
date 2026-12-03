@@ -386,7 +386,7 @@ html.dev-layout .layout-switch{display:flex!important}
 @media(min-width:821px){.hp-stats .st-track>div{padding:22.5px 30px}}
 .ai-pill .rot{display:inline-grid;overflow:hidden;transition:width .5s cubic-bezier(.65,0,.35,1)}
 .ai-pill .rot>span{grid-area:1/1;justify-self:start;white-space:nowrap;visibility:hidden}
-.ai-pill .rot>span.on{visibility:visible}
+.ai-pill .rot>span.on,.ai-pill .rot:not([data-on])>span:first-child{visibility:visible}
 @media(min-width:821px){
 .hp-stats .st-track>div{font-size:16px;width:13.4em;height:6.8em;min-width:0;padding:0;box-sizing:border-box;justify-content:center;margin:0;transition:font-size .25s ease,margin .25s ease,transform .15s ease-out,box-shadow .25s ease}
 .hp-stats .st-track>div b{font-size:2.25em}

@@ -474,7 +474,7 @@ document.addEventListener('pointerout',function(e){var d=c(e);if(d&&!d.contains(
 <script>(function(){function init(r){var a=[].slice.call(r.children),i=0,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;r.dataset.on='1';function w(){r.style.width=a[i].getBoundingClientRect().width+'px'}
 a[0].classList.add('on');w();window.addEventListener('resize',w);if(document.fonts)document.fonts.ready.then(w);if(reduce)return;
 setInterval(function(){r.style.width='0px';setTimeout(function(){a[i].classList.remove('on');i=(i+1)%a.length;a[i].classList.add('on');w()},550)},3500)}
-var n=0,t=setInterval(function(){var r=document.querySelector('.ai-pill .rot:not([data-on])');if(r){init(r);clearInterval(t)}else if(++n>50)clearInterval(t)},100)})();</script>
+var n=0,t=setInterval(function(){var r=document.querySelector('.ai-pill .rot:not([data-on])');if(r){init(r);clearInterval(t)}else if(++n>300)clearInterval(t)},100)})();</script>
 <script src="./headline.js?v=7"></script>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5600}}'>
 class Component extends DCLogic {
