@@ -67,7 +67,7 @@ void main() {
     gl.uniform3fv(U.base, rgb(cfg.base));
     gl.uniform3fv(U.accent, rgb(cfg.accent));
     gl.uniform3fv(U.ink, rgb(cfg.ink));
-    var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    var dpr = 0.6;
     function resize() {
       canvas.width = Math.max(1, Math.floor(canvas.clientWidth * dpr));
       canvas.height = Math.max(1, Math.floor(canvas.clientHeight * dpr));
@@ -88,6 +88,7 @@ void main() {
     function frame(now) {
       if (!reduce) requestAnimationFrame(frame);
       if (!seen || document.hidden) { last = 0; return; }
+      if (last && now - last < 32) return;
       var step = last ? Math.min((now - last) / 1000, 0.1) : 0;
       last = now;
       pull += (goal - pull) * (1 - Math.exp(-step * 3));
