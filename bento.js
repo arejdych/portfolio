@@ -72,8 +72,8 @@
   }
   var dot = null, dx = 0, dy = 0, dtx = 0, dty = 0, draf = 0, shown = false;
   function dtick() {
-    dx += (dtx - dx) * (reduce ? 1 : 0.2);
-    dy += (dty - dy) * (reduce ? 1 : 0.2);
+    dx += (dtx - dx) * (reduce ? 1 : 0.55);
+    dy += (dty - dy) * (reduce ? 1 : 0.55);
     dot.style.transform = 'translate(' + dx + 'px,' + dy + 'px) translate(-50%,-50%)';
     draf = (Math.abs(dtx - dx) + Math.abs(dty - dy) > 0.1) ? requestAnimationFrame(dtick) : 0;
   }

@@ -71,10 +71,10 @@ html.layout-bento4 #work-bento .alt .d{grid-column:8/13}
 }
 
 /* Cursor bubble (fine pointers only) */
-.cursor-bubble{position:fixed;left:0;top:0;z-index:100;box-sizing:border-box;height:44px;padding:0 10px 0 18px;gap:10px;margin:0;border-radius:259px;background:#fff;color:#000;display:flex;align-items:center;white-space:nowrap;font:500 14px Geist,sans-serif;mix-blend-mode:difference;pointer-events:none;opacity:0;transition:opacity .3s ease}
+.cursor-bubble{position:fixed;left:0;top:0;z-index:100;box-sizing:border-box;height:44px;padding:0 10px 0 18px;gap:10px;margin:0;border-radius:259px;background:#fff;color:#000;display:flex;align-items:center;white-space:nowrap;font:500 14px Geist,sans-serif;mix-blend-mode:difference;pointer-events:none;opacity:0;transition:opacity .3s ease;will-change:transform}
 .cursor-bubble i{font:400 16px/1 Geist,sans-serif;font-style:normal}
 .cursor-bubble.on{opacity:1}
-.cursor-dot{position:fixed;left:0;top:0;z-index:100;width:16px;height:16px;border-radius:259px;background:#000;pointer-events:none;opacity:0;transition:opacity .2s ease}
+.cursor-dot{position:fixed;left:0;top:0;z-index:100;width:16px;height:16px;border-radius:259px;background:#000;pointer-events:none;opacity:0;transition:opacity .2s ease;will-change:transform}
 .cursor-dot.on{opacity:1}
 @media(hover:hover) and (pointer:fine){
   html.has-dot,html.has-dot *{cursor:none}
