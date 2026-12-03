@@ -429,3 +429,6 @@ html.layout-bento-lead #work-bento .cs.fx .cell.a img,html.layout-bento-lead #wo
 html.layout-bento-lead #work-bento .fitbg .fitph img{height:min(650px,56cqw)}
 html.layout-bento-lead #work-bento .fitbg .fitph img.mid{height:min(746px,64.3cqw)}
 }
+@media(min-width:821px){
+html.layout-bento-lead #work-bento .cs:not(.real) .bento:has(.fitbg){height:auto;aspect-ratio:1152/744}
+}
