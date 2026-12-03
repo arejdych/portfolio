@@ -26,7 +26,7 @@ posthog.init('phc_rXocHwV3Fnn8ikS7xdJqceB8DdhWhdorYXB6jXZ2tmd9', {
     b.setAttribute('role', 'dialog');
     b.setAttribute('aria-label', 'Cookie consent');
     b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;max-width:460px;z-index:9999;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(11,15,26,.1);box-shadow:0 8px 32px rgba(11,15,26,.14);font:14px/1.45 Geist,system-ui,sans-serif;color:#0B0F1A';
-    b.innerHTML = '<div style="margin-bottom:12px">I use analytics to see how people use this site, including anonymous session recordings. Form inputs are masked. OK with that?</div><div style="display:flex;gap:8px"></div>';
+    b.innerHTML = '<div style="margin-bottom:12px">I collect anonymous data to see how people use this site and improve it. OK with that?</div><div style="display:flex;gap:8px"></div>';
     function btn(label, primary, val) {
       var x = document.createElement('button');
       x.textContent = label;
