@@ -417,3 +417,7 @@ html.layout-bento-lead #work-bento .cs.fx .cell.d{order:3}
 html.layout-bento-lead #work-bento .cs.fx .cell.e{order:4}
 html.layout-bento-lead #work-bento .cs.fx .cell.b{order:5}
 }
+@media(max-width:820px){
+html.layout-bento-lead #work-bento .cs.fx .cell.e img.gl{width:59%;bottom:-20%}
+html.layout-bento-lead #work-bento .cs.fx .cell.e img.cn{left:59%;top:73%;width:10.5%}
+}
