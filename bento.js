@@ -1,39 +1,5 @@
 (function () {
-  var KEY = 'work-layout';
-  var VALID = ['bento', 'bento-lead', 'bento4', 'classic'];
-  var root = document.documentElement;
-  var LOCAL = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname);
-  if (LOCAL) root.classList.add('dev-layout');
-
-  function read() {
-    if (!LOCAL) return 'bento-lead';
-    var q = new URLSearchParams(location.search).get('layout');
-    if (VALID.indexOf(q) > -1) return q;
-    try { var s = localStorage.getItem(KEY); if (VALID.indexOf(s) > -1) return s; } catch (e) {}
-    return 'bento-lead';
-  }
-
-  function apply(v) {
-    VALID.forEach(function (n) { root.classList.toggle('layout-' + n, n === v); });
-    var sel = document.getElementById('work-layout');
-    if (sel && sel.value !== v) sel.value = v;
-  }
-
-  apply(read());
-  window.addEventListener('load', function () { apply(read()); setTimeout(function () { apply(read()); }, 600); });
-
-  // The page is rendered asynchronously, so delegate events and sync the select once it exists.
-  document.addEventListener('change', function (e) {
-    if (e.target && e.target.id === 'work-layout') {
-      var v = e.target.value;
-      try { localStorage.setItem(KEY, v); } catch (err) {}
-      apply(v);
-      window.dispatchEvent(new Event('resize'));
-    }
-  });
-  new MutationObserver(function (_, obs) {
-    if (document.getElementById('work-layout')) { apply(read()); obs.disconnect(); }
-  }).observe(document.documentElement, { childList: true, subtree: true });
+  document.documentElement.classList.add('layout-bento-lead');
 
   // Cursor bubble: over a case study card the pointer becomes a "View" label that follows the mouse.
   if (!window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
